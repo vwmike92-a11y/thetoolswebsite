@@ -425,7 +425,7 @@
     // banner
     if(cur){
       banner.hidden=false; banner.className='pkg-banner pk-'+cur.key;
-      banner.innerHTML='<h2>Package '+cur.n+': '+cur.name+'</h2><p>'+n+' books · <strong>'+money(est)+'</strong> before shipping. Includes '+cur.ads+', free monthly activity packs and free artwork with your store\'s name. Mix the titles any way you like: the package stays as long as your total is '+cur.min+' books or more.'+(nextPk?' Add '+books(nextPk.min-n)+' to move up to the '+nextPk.name+' package.':'')+'</p>';
+      banner.innerHTML='<h2>Package '+cur.n+': '+cur.name+'</h2><p>'+n+' books · <strong>'+money(est)+'</strong> before shipping. Includes '+cur.ads+', free activity packs and free artwork with your store\'s name. Mix the titles any way you like: the package stays as long as your total is '+cur.min+' books or more.'+(nextPk?' Add '+books(nextPk.min-n)+' to move up to the '+nextPk.name+' package.':'')+'</p>';
     } else if(pk){
       banner.hidden=false; banner.className='pkg-banner changed';
       banner.innerHTML='<p>'+(n? 'You\'re '+books(pk.min-n).replace(' more','')+' away from the '+pk.name+' package. Add '+books(pk.min-n)+', in any mix of titles, to get $'+pk.rate.toFixed(2)+' a book and '+pk.ads+'.' : 'Choose your books below. '+pk.min+' books or more, in any mix of titles, makes the '+pk.name+' package.')+' <button type="button" id="pkgRestore">Fill in '+pk.qty+' of each title</button></p>';
